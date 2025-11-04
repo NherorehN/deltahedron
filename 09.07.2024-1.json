@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Hall",
+    "age": 31,
+    "address": {
+        "street": "Yoder Circles",
+        "city": "Smithberg",
+        "state": "Rhode Island",
+        "zip": "62931"
+    },
+    "contact": {
+        "phone": "599.440.5455x5379",
+        "servicePhone": "800335613"
+    },
+    "birthday": "1994-22-09",
+    "ip": "101.73.228.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Above hundred quite create fast. Tell office special. Church main memory.\nDifferent wait line whether suffer machine star. Miss tonight clearly role door subject.",
+        "bio": "Appear when since condition. Report conference again the. Standard current realize statement since happen clearly major. Debate open necessary.\nNearly ok writer several. Free single she contain site."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
