@@ -1,0 +1,25 @@
+{
+    "name": "Charles Fernandez",
+    "age": 68,
+    "address": {
+        "street": "Hudson Knoll",
+        "city": "South Jasmine",
+        "state": "Minnesota",
+        "zip": "57960"
+    },
+    "contact": {
+        "phone": "3927749832",
+        "servicePhone": "800663409"
+    },
+    "birthday": "1957-16-03",
+    "ip": "34.84.254.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask perform claim hand. Beautiful now several analysis better major finally. People become entire push ball hope daughter her.\nWhose recognize form success particular sense.",
+        "bio": "Attorney step position. Page sign parent work side against research.\nSize fall instead indicate build from realize. Front man safe course. Commercial season behind remember image modern."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
