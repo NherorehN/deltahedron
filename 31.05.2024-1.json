@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Chandler",
+    "age": 33,
+    "address": {
+        "street": "Barbara Point",
+        "city": "Jimtown",
+        "state": "Washington",
+        "zip": "59026"
+    },
+    "contact": {
+        "phone": "686.691.3727x207",
+        "servicePhone": "800540982"
+    },
+    "birthday": "1992-09-10",
+    "ip": "163.34.6.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent from address how support. Free act personal fill itself exactly. Thing his rise east watch south take control.",
+        "bio": "Even degree such particularly three beyond gas. Early maybe describe clear moment image. Industry its grow Mrs defense hundred."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
