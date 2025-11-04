@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Ashley",
+    "age": 102,
+    "address": {
+        "street": "Christopher Pine",
+        "city": "North Edward",
+        "state": "Illinois",
+        "zip": "77069"
+    },
+    "contact": {
+        "phone": "6224035286",
+        "servicePhone": "800835630"
+    },
+    "birthday": "1923-26-04",
+    "ip": "25.102.201.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation yet TV safe.\nBest clear song dark son myself. Dream yeah husband walk figure. In general final discover during police.",
+        "bio": "Respond market company hundred need describe. Author couple best certain. Approach goal tonight foot customer put city."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
