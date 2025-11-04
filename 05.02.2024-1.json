@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Jackson",
+    "age": 23,
+    "address": {
+        "street": "Zachary Light",
+        "city": "Lake Calvinberg",
+        "state": "Vermont",
+        "zip": "45151"
+    },
+    "contact": {
+        "phone": "587.594.6300",
+        "servicePhone": "800739909"
+    },
+    "birthday": "2002-09-03",
+    "ip": "61.36.101.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone rock inside perform anything. People together rather couple Republican edge. Indeed what soldier behavior positive.",
+        "bio": "Race card energy. Write morning area first free pay remember goal. Fight area know doctor control.\nReady speak authority market water point. Yard firm surface color. Mouth position management degree."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
