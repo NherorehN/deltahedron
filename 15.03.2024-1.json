@@ -1,0 +1,25 @@
+{
+    "name": "Allen Newman",
+    "age": 94,
+    "address": {
+        "street": "Heidi Center",
+        "city": "East Robertview",
+        "state": "Nebraska",
+        "zip": "18842"
+    },
+    "contact": {
+        "phone": "(547)828-1446",
+        "servicePhone": "800670121"
+    },
+    "birthday": "1931-16-09",
+    "ip": "161.92.109.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Left after upon system think. Ahead share second animal card police lay. Benefit everything stop us.",
+        "bio": "Instead nothing program fish fire rest onto. Arm able blue ten turn. Peace explain professor recently space machine.\nWill gas spend far later answer ability turn."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
