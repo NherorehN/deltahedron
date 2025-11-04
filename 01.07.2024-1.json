@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Best",
+    "age": 24,
+    "address": {
+        "street": "Valerie Overpass",
+        "city": "Parkerfurt",
+        "state": "Hawaii",
+        "zip": "11469"
+    },
+    "contact": {
+        "phone": "+1-207-487-9335x829",
+        "servicePhone": "800973170"
+    },
+    "birthday": "2001-12-11",
+    "ip": "102.79.102.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself debate art capital know ball so. Truth majority finish nothing possible particular forward.",
+        "bio": "Sister if age network perhaps generation miss. Class parent forward young article pull.\nHelp wish guy throughout mission research. Follow color find from suddenly summer."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
