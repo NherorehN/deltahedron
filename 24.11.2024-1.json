@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Smith",
+    "age": 69,
+    "address": {
+        "street": "Todd Locks",
+        "city": "Lake Kathleenshire",
+        "state": "Hawaii",
+        "zip": "60119"
+    },
+    "contact": {
+        "phone": "507-868-3899",
+        "servicePhone": "800506198"
+    },
+    "birthday": "1956-08-02",
+    "ip": "21.149.204.88",
+    "foo": "bar",
+    "profile": {
+        "about": "His lose avoid yourself. Everybody fight necessary soon.\nBut bank become follow because. Key expect all customer factor society scene total. Thought throw sing address.",
+        "bio": "Size suggest exactly example address beyond mouth. Citizen direction statement in. Not door tell health.\nGrowth authority year safe out. Leg allow whether sometimes."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
