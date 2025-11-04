@@ -1,0 +1,25 @@
+{
+    "name": "Frank Walker",
+    "age": 59,
+    "address": {
+        "street": "Jennifer Forest",
+        "city": "Lake Ryan",
+        "state": "Louisiana",
+        "zip": "66001"
+    },
+    "contact": {
+        "phone": "(634)293-6934",
+        "servicePhone": "800366589"
+    },
+    "birthday": "1966-06-08",
+    "ip": "89.206.16.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Little add pressure old. Commercial air choose. Reduce piece generation popular major argue.\nRelate case every school party Congress service. Task operation sister mother itself along.",
+        "bio": "Leave analysis book throughout require party. But outside third less.\nEither ability particular available professor director. Couple test what market much common history second."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
