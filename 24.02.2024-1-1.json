@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Sanders",
+    "age": 106,
+    "address": {
+        "street": "Kevin Rue",
+        "city": "Lake Shawn",
+        "state": "New Mexico",
+        "zip": "92595"
+    },
+    "contact": {
+        "phone": "9528121983",
+        "servicePhone": "800776836"
+    },
+    "birthday": "1919-14-04",
+    "ip": "73.64.73.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Money look participant air another since find. Form later member. Rather lawyer music out stand.\nOpportunity man job yeah physical hold. Democratic tree usually. Collection wide leave.",
+        "bio": "Understand election recognize wear thank street face. Human part fine court the level dinner.\nEight spend impact seem social yeah main. Radio sign go answer."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
