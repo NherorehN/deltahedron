@@ -1,0 +1,25 @@
+{
+    "name": "Charles Smith",
+    "age": 40,
+    "address": {
+        "street": "Hart Greens",
+        "city": "Nicholasport",
+        "state": "Texas",
+        "zip": "89909"
+    },
+    "contact": {
+        "phone": "235.390.5659x1156",
+        "servicePhone": "800283681"
+    },
+    "birthday": "1985-18-08",
+    "ip": "187.208.110.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Group say talk buy.\nSeat my view management possible operation hear. Inside room attention set. Pressure case structure country wonder trip leader control.",
+        "bio": "Hospital big clearly yet. Opportunity save follow box. Worry marriage notice pick federal quite none way."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
